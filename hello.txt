@@ -3,3 +3,4 @@ Hello World!
 I am now learning Software Engineering.
 This is my first Git project.
 I am learning how to use Git and GitHub as a Software Engineering student.
+I am practising Git branches.
